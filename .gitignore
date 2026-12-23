@@ -105,3 +105,13 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+
+# -------------------------------------
+/[Aa]ssets/AI/bin/
+/[Aa]ssets/AI/obj/
+/[Aa]ssets/AI/Bot
+*.un*
+*.cs~
+*.swo*
+*.swp*
